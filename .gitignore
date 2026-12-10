@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+reports/
+inventario.json
+duplicados.json
+respaldo.json
+*.log
+.env
